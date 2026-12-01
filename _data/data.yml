@@ -76,6 +76,10 @@ education:
 experiences:
     title: Experiences
     info:
+      - role: AI Research / Software Engineer
+        time: Jan 2025 - Present
+        company: EverEx
+
       - role: Intensive AI program
         time: Jan 2022 - Jul 2022
         company: Carnegie Mellon University, Pittsburgh
@@ -114,6 +118,16 @@ publications:
         link: "https://jsleeo424.github.io/KARI"
         authors: Dayoung Gong*, Joonseok Lee*, Deunsol Jung, Suha Kwak, and Minsu Cho
         conference: NeurIPS 2023
+
+      - title: "Verification of Markerless Gait Analysis: Multi-Camera and Single-Camera Approaches in Comparison to Marker-Based Gait Analysis"
+        link: "https://doi.org/10.3390/medicina62020418"
+        authors: Yong Seok Park, Yeon Woo Yu, Hari Cha, Joon Seok Lee, Chan Yoon, Byung-Hoon Kim, Jae Hyeon Park, and Ki-Kwang Lee
+        conference: Medicina 2026, 62(2), 418
+
+      - title: "MVVBench: Benchmarking 4D Reasoning in Vision-Language Models"
+        link: "https://huggingface.co/datasets/everex/MVVBench"
+        authors: Hyungjin Chung, Byeongjun Park, Joonseok Lee, Hojun Kim, Jaeho Choi, and Byung-Hoon Kim
+        conference: NeurIPS 2026 Evaluations and Datasets Track (Poster)
 
 skills:
     title: Skills &amp; Proficiency
