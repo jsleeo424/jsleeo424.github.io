@@ -78,7 +78,10 @@ experiences:
     info:
       - role: AI Research / Software Engineer
         time: Jan 2025 - Present
-        company: EverEx
+        company: EverEx, Seoul
+        details: |
+            - Human pose estimation on edge devices
+            - Gait analysis
 
       - role: Intensive AI program
         time: Jan 2022 - Jul 2022
